@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Ali Aamir 👋</h1>
-<h3 align="center">Full Stack Python Developer (FastAPI) | Data Engineering | AI/ML Enthusiast</h3>
+<h3 align="center">Python Developer (FastAPI) | Data Engineering | AI/ML Enthusiast</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/B.Tech-CSE-1F3864?style=flat-square" />
